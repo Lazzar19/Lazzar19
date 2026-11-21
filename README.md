@@ -13,10 +13,6 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,cs&perline=8" />
 </p>
 
-<h3 align="center">Frameworks & Runtime</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,dotnet&perline=8" />
-</p>
 
 <h3 align="center">Databases</h3>
 <p align="center">
