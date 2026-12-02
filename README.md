@@ -1,4 +1,3 @@
-<h1 align="center">Hi, I'm Lazar 👋</h1>
 
 <p align="center">
   <b>Applied Computer Science</b> student @ <b>Faculty of Technical Sciences, Novi Sad</b><br/>
